@@ -69,7 +69,7 @@ img{display:block;max-width:100%}
 
 /* hero */
 .hero{position:relative;height:100vh;height:100svh;min-height:560px;padding:var(--hd) var(--gut) 0;display:flex;flex-direction:column}
-.hero h1{flex:1;display:flex;flex-direction:column;justify-content:center;font:400 200px/.86 var(--en);font-weight:400}
+.hero h1{flex:1;display:flex;flex-direction:column;justify-content:center;font:400 200px/1 var(--en)}
 .hl{display:block;white-space:nowrap}
 .hl .w{display:flex;justify-content:space-between;width:100%}
 .hl .c{width:var(--cw,auto)}
@@ -94,7 +94,7 @@ img{display:block;max-width:100%}
 .band-t{display:inline-flex;align-items:center;will-change:transform}
 .bi{display:inline-flex;align-items:baseline;gap:.35em;padding:.18em 0}
 .bi b{font:400 clamp(42px,6.4vw,96px)/1 var(--en);letter-spacing:.01em}
-.bi small{font:700 clamp(13px,1.15vw,17px)/1.2 var(--tx);max-width:9em;white-space:normal}
+.bi small{font:700 clamp(13px,1.15vw,17px)/1.2 var(--tx);white-space:nowrap}
 .band i{font-style:normal;font:400 clamp(20px,2.4vw,34px)/1 var(--en);margin:0 .9em}
 .b2 .bi b{color:transparent;-webkit-text-stroke:1.5px var(--y)}
 
@@ -140,7 +140,7 @@ img{display:block;max-width:100%}
 .hx-tr{display:flex;height:100%;will-change:transform}
 .pn{flex:0 0 auto;height:100%;padding:calc(var(--hd) + 20px) clamp(20px,3vw,48px) 64px;display:flex;flex-direction:column;justify-content:flex-end}
 .pn-intro{width:min(94vw,1180px);padding-left:var(--gut)}
-.pn-intro h2{font:400 min(30svh,19vw)/.82 var(--en);white-space:nowrap}
+.pn-intro h2{font:400 min(28svh,19vw)/.96 var(--en);white-space:nowrap}
 .pn-intro h2 .ko{display:block;font:400 min(11svh,10.5vw)/1.05 var(--ko);margin-top:.18em}
 .pn-intro .body{margin-top:22px}
 .pn-intro .lnk{margin-top:18px;align-self:flex-start}
@@ -150,8 +150,8 @@ img{display:block;max-width:100%}
 .th-name strong{font:400 clamp(22px,2.6vw,36px)/1.15 var(--ko)}
 .th-name span{font-size:13px;color:var(--y6);white-space:nowrap}
 .pn-facts{width:min(96vw,1100px);padding-right:var(--gut)}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 26px;align-items:end}
-.facts b{font:400 min(34svh,30vw)/.8 var(--en)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:14px 26px;align-items:end}
+.facts b{font:400 min(30svh,30vw)/.92 var(--en)}
 .facts span{font:400 clamp(24px,3.2vw,46px)/1.1 var(--ko);padding-bottom:.25em}
 .langs{margin-top:22px;display:flex;flex-wrap:wrap;gap:4px 18px;font:600 clamp(14px,1.3vw,18px)/1.6 var(--tx)}
 .feat{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
@@ -186,7 +186,7 @@ img{display:block;max-width:100%}
 .appr ul{display:flex;flex-wrap:wrap;gap:6px 0;font:400 clamp(24px,2.8vw,42px)/1.15 var(--ko)}
 .appr li{list-style:none}
 .appr li:not(:last-child)::after{content:"/";margin:0 .35em;color:var(--y6);font-family:var(--tx);font-weight:300}
-.steps{margin-top:26px;counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 20px}
+.steps{margin-top:clamp(40px,5vw,70px);counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 20px}
 .steps li{list-style:none;border-top:2px solid var(--y);padding-top:10px}
 .steps li b{display:block;font:400 clamp(20px,1.9vw,27px)/1.2 var(--ko)}
 .steps li span{font-size:14px;color:var(--y6);line-height:1.45;display:block;margin-top:4px}
@@ -206,9 +206,9 @@ img{display:block;max-width:100%}
 .sf-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
 .sf-top h2{font:400 clamp(54px,11vw,170px)/.95 var(--ko)}
 .sf-top p{font:700 16px/1.4 var(--tx)}
-.soon{font:400 clamp(130px,36vw,560px)/.8 var(--en);margin-top:clamp(20px,3vw,40px)}
+.soon{font:400 clamp(130px,36vw,560px)/.8 var(--en);margin-top:clamp(40px,6vw,90px)}
 .soon .w{display:flex;justify-content:space-between;width:100%}
-.sf .body{color:var(--k);margin-top:clamp(24px,3vw,40px);font-size:18px}
+.sf .body{color:var(--k);margin-top:clamp(50px,6vw,90px);font-size:18px}
 
 /* channels */
 .chn-t{font-family:var(--ko);line-height:.95}
@@ -238,6 +238,7 @@ img{display:block;max-width:100%}
 
 /* contact */
 .ct-t{font-family:var(--en)}
+.ct-t .fit{line-height:.98}
 .mail{display:block;margin-top:clamp(40px,6vw,90px);font-family:var(--en);text-transform:lowercase;line-height:.9;white-space:nowrap}
 .mail .fi{transition:color .3s}
 @media (max-width:760px){.mail .ma,.mail .mb{display:block}}
@@ -578,7 +579,7 @@ input::placeholder,textarea::placeholder{color:var(--y3)}
     const hero = $('.hero'), h1 = $('h1', hero), lines = $$('.hl', h1), foot = $('.hero-foot');
     const W = h1.clientWidth;
     const H = hero.clientHeight - parseFloat(getComputedStyle(hero).paddingTop) - foot.offsetHeight - 8;
-    const lh = .86, fill = innerWidth >= 760 ? .7 : .97;
+    const lh = 1.02, fill = innerWidth >= 760 ? .7 : .97;
     let s = Math.min(H / 3 / lh, innerWidth >= 760 ? 9999 : W * .62);
     const minSx = .72, maxSx = 1.6;
     h1.style.fontSize = s + 'px';
@@ -656,7 +657,7 @@ input::placeholder,textarea::placeholder{color:var(--y3)}
     groups.forEach(o => {
       if (!o.on) return;
       const fs = parseFloat(getComputedStyle(o.el.querySelector('.c') || o.el).fontSize) || 100;
-      const max = fs * .085;
+      const max = Math.min(fs * .06, 13);
       o.gs.forEach(it => {
         const r = it.g.getBoundingClientRect();
         const d = Math.hypot(r.left + r.width / 2 - ptr.x, r.top + r.height / 2 - ptr.y);
@@ -672,15 +673,15 @@ input::placeholder,textarea::placeholder{color:var(--y3)}
   function soon() {
     const r = sf.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
     const p = clamp(1 - (r.top + r.height / 2) / (innerHeight / 2 + r.height / 2), -1, 1);
-    soonG.forEach((g, i) => { g.style.transform = `translateY(${(i % 2 ? 1 : -1) * p * -14}%)`; });
+    soonG.forEach((g, i) => { g.style.transform = `translateY(${(i % 2 ? 1 : -1) * p * -7}%)`; });
   }
 
   // main loop: skew, bands, horizontal track
   let lastY = scrollY, vel = 0, lastT = performance.now(), skPrev = 0;
   function tick(t) {
     const dt = Math.min(64, t - lastT) / 16.67; lastT = t;
-    const y = scrollY, dv = y - lastY; lastY = y;
-    vel += (dv - vel) * .14;
+    const y = scrollY, dv = clamp(y - lastY, -160, 160); lastY = y;
+    vel += (dv - vel) * Math.min(1, .14 * dt);
     if (!RM) {
       const sk = clamp(vel * -.28, -11, 11);
       if (Math.abs(sk - skPrev) > .01) { root.style.setProperty('--sk', sk.toFixed(2)); skPrev = sk; }
